@@ -1,0 +1,4 @@
+streamlit
+keyboard
+psutil
+pillow
